@@ -1,0 +1,89 @@
+@keyframes color-change {
+  0%   { color: blue; 
+    margin-left: 50px; 
+    margin-right: 10px; }
+  50%  { color: rgb(191, 255, 0); 
+    margin-left: 60px; 
+    margin-right: 60px;}
+  100% { color: rgb(209, 117, 255); 
+    margin-left: 50px; 
+    margin-right: 50px; }
+}
+@keyframes color-change2 {
+  0%   { color: blue; }
+  50%  { color: red; }
+  100% { color: blue; }
+}
+body {
+    font-family: Arial,  sans-serif; /* Семейство шрифтов */
+    font-size: 15px; /* Размер основного шрифта в <p></p>  */
+    background-color: #eaabbf; /* Цвет фона веб-страницы */
+    color: #333333; /* Цвет основного текста */ 
+}
+h1 {
+    text-align: center;
+    color: #5988FF; /* Цвет заголовка */
+    font-size: 24px; /* Размер шрифта в пунктах */
+    font-family: Georgia, serif; /* Семейство шрифтов */
+    animation: color-change 3s infinite;
+    background-color: #ff0000;
+    animation-duration: 3s;
+    animation-name: slidein;
+}
+
+@keyframes slidein {
+  from {
+    margin-left: 100%;
+    width: 300%;
+  }
+
+  to {
+    margin-left: 0%;
+    width: 100%;
+  }
+
+  75% {
+    font-size: 300%;
+    margin-left: 25%;
+    width: 150%;
+  }
+}
+p {
+    margin-bottom: 15px; 
+    text-align: center;
+}
+.img {
+    border-radius: 20px;
+    margin-left: 400px;
+    margin-right: 300px;
+    max-width: 300px;
+    height: auto;   
+    border-radius: 20px;
+    border: 2px solid white;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+h2 {
+    color: #ff0000;
+    font-size: 40px; 
+    animation: color-change2 3s infinite;
+}
+.imgone {
+    border-radius: 20px;
+    margin-left: 400px;
+    margin-right: 300px;
+    max-width: 300px;
+    height: auto;   
+    border: 2px solid white;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    width: 50%;
+}
+.ashka {
+    font-size: 20px;
+    text-decoration-color: #D6FF6B;
+    color: #b42940;
+}
